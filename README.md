@@ -176,7 +176,11 @@ Este proyecto está bajo la licencia MIT.
 
 ## 👥 Soporte
 
-Para soporte, abre un issue en el repositorio o contacta a support@medconnect.co
+Para soporte, abre un issue en el repositorio o contacta a Discord <div aling="left">
+ <a href="https://discord.com/users/742371315859587094" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Discord&logo=discord&label=&color=7289DA&logoColor=white&labelColor=&style=for-the-badge" height="40" alt="discord logo"  />
+  </a>
+  </div>
 
 ---
 
