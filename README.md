@@ -1,5 +1,11 @@
 # MedConnect - Plataforma de Telemedicina
 
+<div align="center">
+     <img src="public/favicon.svg" width="190" alt="MedConnect Logo" />
+</div>
+
+---
+
 Una aplicación moderna de telemedicina construida con **React**, **TypeScript**, y **Vite**. Permite a usuarios agendar citas médicas y realizar consultas por videollamada.
 
 ## 🚀 Características
